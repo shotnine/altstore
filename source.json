@@ -1,0 +1,396 @@
+{
+  "name": "shotnine",
+  "identifier": "io.github.shotnine.source",
+  "subtitle": "Free, open-source iPhone apps",
+  "description": "All of shotnine's sideloadable apps in one source. Each app is open source on GitHub.",
+  "iconURL": "https://github.com/shotnine.png",
+  "website": "https://github.com/shotnine",
+  "tintColor": "#30D158",
+  "featuredApps": [
+    "com.shotnine.energican",
+    "com.shotnine.vertvid"
+  ],
+  "apps": [
+    {
+      "name": "energiCAN",
+      "bundleIdentifier": "com.shotnine.energican",
+      "developerName": "shotnine",
+      "subtitle": "Live dashboard for Energica motorcycles",
+      "localizedDescription": "A live dashboard for Energica motorcycles over a Bluetooth OBD dongle.\n\n• Ride screen: speed, power, consumption, range (including range at set speeds), battery and cell data, turn-signal arrows with optional click sound and forgotten-signal alarms, tilt and trip pages, named trip counters with reminders, rearrangeable layout.\n• Charging: live charge view, optional charge current / limit / stop controls, balance assist and a cell-spread goal.\n• Battery alerts with optional ride-mode switching, parked-idle reminder, cell-spread records.\n• CAN sniffer, signal mapper, recorder and diagnostics.\n\nUnofficial: not made, endorsed or supported by Energica. Commands to the bike are community-researched and off by default. Use at your own risk.\n\nThis AltStore / SideStore build leaves out the Lock Screen Live Activity (a widget extension that needs a second app ID), so it installs with a free Apple ID. Everything else is the same. The full build with the Live Activity is on GitHub and TestFlight.",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/energiCAN/main/Support/AppIcon.png",
+      "tintColor": "#30D158",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.24",
+          "buildVersion": "48",
+          "date": "2026-12-11",
+          "localizedDescription": "iOS 1.0.24 (48). The Android APK for this version follows later.\n\n**ABRP**\n- ABRP button at the top left of the dashboard once ABRP live data is set up (Settings → ABRP; can be hidden).\n- Optional \"Open ABRP when connected\" (off by default): switches to ABRP once per connection, a few seconds after the bike goes live, but not while it's plugged in.\n- Demo data still isn't sent to ABRP by default. New option, Send demo data too (Settings → ABRP), sends a running demo's numbers so you can try ABRP without the bike. They replace the real charge level in ABRP until the bike sends again.\n\n**Running in the background**\n- When another app is on screen, the app's refresh now runs whenever data arrives from the bike, so ABRP uploads, alerts and the Live Activity keep going.\n- A ride you started keeps recording GPS in the background (iOS shows the blue location pill).\n- Bluetooth state restoration: if iOS closes energiCAN to free memory while connected, it relaunches it in the background and picks the dongle link back up. This doesn't happen after you swipe the app away.\n- Less work in the background (the sniffer list isn't rebuilt).\n\nNot yet tested on the bike.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.24/energiCAN-1.0.24-no-widget.ipa",
+          "size": 6689363,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.23",
+          "buildVersion": "46",
+          "date": "2026-12-10",
+          "localizedDescription": "- **ABRP live data** (Settings → Data → ABRP live data): sends the bike's charge level, power, speed, charging/DC/parked state, pack voltage and current, battery temperature, odometer, range and energy left to A Better Route Planner every 5 seconds while connected, so ABRP plans with the bike's real state of charge.\n  1. In ABRP: your vehicle's settings → Live data → Generic → copy the token, paste it in energiCAN.\n  2. Get a free telemetry API key on the ABRP website (API keys → Telemetry; link in the app) and paste it too.\n  - Optional: include the phone's location (while the app is in use) and an ABRP car model code.\n  - \"Show what would be sent\" previews the data; \"Send one point now\" tests the setup. Demo data is never sent.\n- Android: same feature (the app now has the Internet permission, used only for ABRP live data).\n- Build 44: Settings now starts with Connection, Ride modes, Charging, Data and ABRP.\n- Build 45:\n  - ABRP token and API key lock once saved (shown as ••••last 4). Tap Edit to change; a different value asks before replacing.\n  - Cell spread logs (Settings → Data): \"Log highest cell spread\" (on) and the new \"Log lowest cell spread\" (off; lowest at rest, best and per day). The card is now \"Cell spread records\".\n  - \"Show last charge estimate\" (Settings → Charging), off by default.\n\n- Build 46:\n  - **SOC offset** (Settings → Battery %): the battery's own SOC can read 1–2 % above the dash. Set an offset (−10 to +10 %) and the app's battery bar, Live Activity, alerts, charge estimates and ride stats use it.\n  - **Check against the dash**: shows the battery's value next to the app's, lets you enter what the dash shows, sets the offset in one tap, and keeps readings at different charge levels to check the gap is constant. Also from holding the battery bar on the ride screen.\n  - **Landscape** (Settings → Screen): Portrait, Turn with phone, or Landscape. The ride screen splits into 1–3 columns in landscape (2 by default).\n  - **ABRP**: new \"Send SOC with offset\" option; off sends the battery's own value as before.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.23/energiCAN-1.0.23-no-widget.ipa",
+          "size": 6612805,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.21",
+          "buildVersion": "41",
+          "date": "2026-12-08",
+          "localizedDescription": "- Charge finish card: shows the bike's own estimate (\"Bike's estimate to 100 %\", DC: to 80 %), without the dash's 9 h 59 min cap. It matches the dash within a couple of minutes on AC (energy ÷ wall power). Hold the card → \"Match the dash…\" fine-tunes it.\n- Charge power cycles Battery → Charger → Wall.\n- Last charge estimate also keeps the other rate (current vs average) and the bike's estimate. Tap it to switch rates, hold to clear.\n- Charge controls enable within a few seconds of connecting or plugging in (previously up to about a minute). No effect on refresh rates while riding.\n- All signals: no longer jumps between Ride and Charge during a snapshot or while open.\n- Charge planner: \"Slow down near the top\" is now optional.\n- Turn signal clicks can start only after the signal has been on a set time (Settings).\n- 3D bike: two fingers turn the view (twist on iPhone; twist or slide on Android) without changing lean or pitch.\n- The safety notice now shows at every launch until you turn that off on the notice.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.21/energiCAN-1.0.21-no-widget.ipa",
+          "size": 6136398,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.20",
+          "buildVersion": "40",
+          "date": "2026-12-08",
+          "localizedDescription": "- All signals → Export snapshot: saves a date- and time-stamped file with every signal, the app's charge figures and the latest raw frame of every CAN ID, then opens the share sheet. \"With full bus scan\" (~30 s) also sweeps every CAN ID the app normally ignores. Handy for comparing with the dash.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.20/energiCAN-1.0.20-no-widget.ipa",
+          "size": 6051438,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.19",
+          "buildVersion": "39",
+          "date": "2026-12-08",
+          "localizedDescription": "- Exit energiCAN button (connect sheet and bottom of Settings): disconnects, ends the Live Activity and closes the app. A Live Activity left behind when the app is swiped away is now cleared.\n- Charge ETA and planner use the energy a charge really takes, about 19.9 kWh for 0–100 % (adjustable in the planner as \"Charge energy\"), so the finish time now lines up with the dash. Battery capacity is still used for range.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.19/energiCAN-1.0.19-no-widget.ipa",
+          "size": 5940078,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.18",
+          "buildVersion": "38",
+          "date": "2026-12-08",
+          "localizedDescription": "- Charge screen: tap the power figure to switch between Battery (power into the pack) and Charger (the onboard charger's output, AC only). Two decimals now.\n- Charge finish card: tap it to base the estimate on the current rate or on the average since the charge started. The other estimate is shown underneath. The Live Activity, Android notification and saved estimate follow your choice.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.18/energiCAN-1.0.18-no-widget.ipa",
+          "size": 5903518,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.17",
+          "buildVersion": "37",
+          "date": "2026-12-08",
+          "localizedDescription": "- Charge finish card reacts faster: charge power is now averaged over about 15 s instead of a minute, and it jumps to the new value right after a current change.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.17/energiCAN-1.0.17-no-widget.ipa",
+          "size": 5875582,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.16",
+          "buildVersion": "36",
+          "date": "2026-12-08",
+          "localizedDescription": "- Charge screen: new \"Charge finish\" card with the estimated time the charge reaches its target.\n- The last estimate is saved automatically. It stays after you disconnect, close the app or ride away, shown as \"Last charge estimate\" with when it was made, the SOC then and AC/DC power. Hold the card to clear it. Demo mode doesn't overwrite it.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.16/energiCAN-1.0.16-no-widget.ipa",
+          "size": 5875454,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.15",
+          "buildVersion": "35",
+          "date": "2026-12-07",
+          "localizedDescription": "**New in 1.0.15**\n\n- **Charge progress in the Live Activity.** While the bike is charging, the Lock Screen and Dynamic Island switch to a charge view: battery %, a bar to the charge limit, the charge power, and when the charge should be done, with a countdown. The finish time allows for Balance assist's slower stage above its trigger %. It can be turned off in Settings → Live Activity → Charge progress while charging.\n- **Android:** while charging, the range notification shows \"⚡ Charging 38 % → 100 %\" with a progress bar, and the finish time, time left and charge power when expanded.\n\n**Which IPA?**\n- `energiCAN-1.0.15.ipa` includes the Live Activity widget. With a free Apple ID it uses one more app ID. With a paid certificate in Feather, the provisioning profile must cover the widget too (a wildcard App ID).\n- `energiCAN-1.0.15-no-widget.ipa` is the same app without the widget, so there's no Live Activity. Use it if your signer refuses the version with the widget.\n- `energiCAN-1.0.15.apk` is the Android app.\n- Also on TestFlight.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.15/energiCAN-1.0.15-no-widget.ipa",
+          "size": 5820750,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.14",
+          "buildVersion": "34",
+          "date": "2026-12-07",
+          "localizedDescription": "**New in 1.0.14**\n\n- **Live Activity in the AltStore build.** Range, charge and energy left now show on the Lock Screen and in the Dynamic Island. Until now the AltStore build couldn't include it. Turn it on in Settings → Live Activity → Range on Lock Screen, and make sure Live Activities are allowed for energiCAN in iPhone Settings.\n- **Turn signals in the Live Activity.** A glowing orange arrow appears on the side that's signalling, and hazards light both sides (the triangle in the minimal view). It fades in and out as the signal changes. iOS doesn't let Live Activities blink. You can turn it off in Settings → Live Activity.\n- **Android:** the range notification shows \"◀ Left\", \"Right ▶\" or \"⚠ Hazards\" while a signal is on.\n\nIf you sign with a free Apple ID, the widget uses one more app ID. If AltStore offers to remove app extensions, keep them, or the Live Activity won't appear.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.14/energiCAN-1.0.14.ipa",
+          "size": 5849529,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.13",
+          "buildVersion": "33",
+          "date": "2026-12-07",
+          "localizedDescription": "**Fixed in 1.0.13**\n\n- Dragging the 3D bike on the tilt page no longer swipes to another ride page. This covers leaning it in the demo and turning the view when live. Swiping elsewhere on the page still changes pages.\n\nAndroid APK attached as well.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.13/energiCAN-1.0.13.ipa",
+          "size": 5793816,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.12",
+          "buildVersion": "32",
+          "date": "2026-12-07",
+          "localizedDescription": "**New in 1.0.12 (includes 1.0.11)**\n\n- **Motor rpm on the speedometer**, in a corner of your choice (Settings → Ride screen).\n- **Charge has its own tab.** The app switches to it when the bike is plugged in and back to Dash when unplugged.\n- **Choose your tabs** (Settings → Tab bar). Screens you turn off are listed at the top of Settings. The Sniffer is there by default.\n- **Dash header options:** put Ride/Charge and the live/demo button on one row, and/or hide the header a few seconds after going live so more of the dash fits. Tap the arrow at the top left to bring it back.\n- **Demo from the Connect screen:** pick Riding, AC charging or DC fast charging there.\n- **Demo throttle and brake** (from 1.0.11): ride the demo bike yourself. Speed, power, consumption and range respond, and ride mode and regen change how it behaves. Tap beside the speed to work the turn signals, or use hazards.\n- **3D bike on the tilt page** (from 1.0.11): follows your bike's lean and pitch. In the demo, drag it to lean and pitch it. Turn it off in Settings → Ride screen.\n\nAndroid APK attached as well.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.12/energiCAN-1.0.12.ipa",
+          "size": 5793208,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.10",
+          "buildVersion": "30",
+          "date": "2026-12-06",
+          "localizedDescription": "- Smoother scrolling: holding a block now opens a menu (Rearrange screen, Hide, speed source, tile width) instead of a hold gesture that fought with scrolling.\n- The turn-signal edge flash is now limited to the speed readout.\n- Pinned signals can be full, half, third or quarter width and share rows. Set this from the hold menu or while rearranging. New tiles are half width.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.10/energiCAN-1.0.10.ipa",
+          "size": 5176896,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.9",
+          "buildVersion": "29",
+          "date": "2026-12-06",
+          "localizedDescription": "- New bundle ID com.shotnine.energican. This installs as a new app next to older energiCAN builds: set your settings up again, then delete the old one.\n- Now available as an AltStore / SideStore source: https://raw.githubusercontent.com/shotnine/energiCAN/main/altstore/source.json\n- Same features as 1.0.8: rearrangeable ride screen (hold any block), turn-signal sounds and alarms, trip counters with reminders, battery alerts, cell-spread records and goal, range at set speeds, idle reminder.",
+          "downloadURL": "https://github.com/shotnine/energiCAN/releases/download/v1.0.9/energiCAN-1.0.9.ipa",
+          "size": 5093821,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "energiCAN connects to your Bluetooth OBD dongle to read data from your motorcycle.",
+          "NSLocationWhenInUseUsageDescription": "energiCAN uses GPS to measure ride distance and speed."
+        }
+      }
+    },
+    {
+      "name": "Vertical Video Editor",
+      "bundleIdentifier": "com.shotnine.vertvid",
+      "developerName": "shotnine",
+      "subtitle": "Join, trim and mute videos",
+      "localizedDescription": "Vertical Video Editor is a simple video joiner and editor.\n\n• Join clips from Photos or Files and drag them into order.\n• Trim each clip, mute single clips, or remove all audio.\n• Original shape (great for vertical screen recordings) or 9:16, 16:9, 1:1, 4:5, 3:4, 4:3, 21:9.\n• Fit with coloured bars or fill and crop, with zoom, position, rotate and flip.\n• Export HEVC or H.264 up to 4K, then save to Photos or share.\n\nEverything happens on the phone. No accounts, ads or tracking.",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/vertvid/main/Support/AppIcon.png",
+      "tintColor": "#E8475A",
+      "category": "photo-video",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "VertVid saves your exported videos to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "6",
+          "date": "2026-12-11",
+          "localizedDescription": "**Layers, lanes, swipe to split, drag to trash**\n\n- **Swipe down on a clip** in the timeline to split it at that spot.\n- **Touch and hold** a clip, text or audio bar to pick it up. Drop it on the trash, which replaces the tool bar while you drag, to delete it. Drop a clip elsewhere on the video row to reorder it, or above the row to turn it into a layer.\n- **Video layers**: Add Clip → Layer adds a clip above the main video at the playhead. Place it as picture-in-picture in any corner, as split screen (top, bottom, left or right half), or full frame. Each layer clip has opacity, volume, trim, speed, looks and Split. Drag it on the preview to position it. \"To Layer\" and \"To Main\" move clips between the main video and the layers.\n- **Multiple lanes**: drag a selected layer, text or audio bar up or down to move it to another lane. New items go on the first free lane.\n- Projects saved by 1.3.0 open fine.",
+          "downloadURL": "https://github.com/shotnine/vertvid/releases/download/v1.4.0/VertVid-1.4.0.ipa",
+          "size": 4196296,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.3.0",
+          "buildVersion": "5",
+          "date": "2026-12-11",
+          "localizedDescription": "**Transitions, text, music and looks**\n\n- **Transitions**: tap the square between two clips on the timeline. Choose dissolve, fade through black or white, slide, push, wipe, zoom or circle, and set the length. \"Use for all cuts\" applies it everywhere. Sound crossfades too.\n- **Text**: Instagram-style, with 14 fonts, colours, box, see-through box, outline, shadow and neon styles, alignment and size. Drag, pinch and twist the text on the video, and animate it in and out. Each text gets its own purple bar on the timeline: drag it to move it, or drag its edges to change how long it shows.\n- **Audio**: music from Files, the soundtrack of any video in Photos, or a voiceover recorded at the playhead. Each has volume, fades, loop and start offset, and its own green or orange bar on the timeline.\n- **Looks** (select a clip, then Look): 13 filters with strength; brightness, contrast, saturation, warmth and vignette; and the Ken Burns zoom/pan.\n- The project now saves automatically. Start over with ••• → New Project.\n- The sound switch now turns off only the clips' own sound, so music and voiceover still play.\n- A new rendering engine: the preview now matches the export exactly.",
+          "downloadURL": "https://github.com/shotnine/vertvid/releases/download/v1.3.0/VertVid-1.3.0.ipa",
+          "size": 3705544,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-11",
+          "localizedDescription": "**Exact sizes, App Store previews and easy positioning**\n\n- Pick an exact output size from a quick list, or type your own. The list includes the App Store app preview sizes: 886×1920, 1920×886, 1080×1920, 1920×1080, 1200×1600 and 1600×1200.\n- App Store sizes switch export to H.264 at 30 fps and add a silent sound track if the video has none. Export shows a checklist that includes the 15–30 second length.\n- Auto framing (the new default) picks Fit or Fill for each clip and centres it. iPhone screen recordings fill 886×1920 exactly.\n- Select a clip, then drag it in the preview to move it and pinch to zoom. It snaps to the centre and edges, and the preview updates as you drag.\n- The Adjust screen has a 3×3 snap pad (edges, corners, centre), plus zoom and position sliders.\n- Tapping a clip moves the playhead into it.",
+          "downloadURL": "https://github.com/shotnine/vertvid/releases/download/v1.2.0/VertVid-1.2.0.ipa",
+          "size": 2213302,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "3",
+          "date": "2026-12-11",
+          "localizedDescription": "**New: an iMovie-style timeline editor**\n\n- Filmstrip timeline with a playhead in the middle: drag to scrub, pinch to zoom.\n- Tap a clip to select it, then drag its yellow edges to trim.\n- Split at the playhead, duplicate, delete, rotate, and switch between Fit and Fill from the tool bar.\n- Per-clip speed (0.25× to 4×, sound keeps its pitch) and volume.\n- Undo and redo.\n- Reorder clips and set the shape from the ••• menu.",
+          "downloadURL": "https://github.com/shotnine/vertvid/releases/download/v1.1.0/VertVid-1.1.0.ipa",
+          "size": 1843078,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-11",
+          "localizedDescription": "- The app is now called VertVid on the home screen and in Settings (it was cut off as \"Vertical Vide…\").",
+          "downloadURL": "https://github.com/shotnine/vertvid/releases/download/v1.0.1/VertVid-1.0.1.ipa",
+          "size": 1258766,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-11",
+          "localizedDescription": "**First release**\n\n- Join videos from Photos or Files, in the order you pick them. Drag to reorder, swipe to duplicate or remove.\n- Trim each clip, with fine ±0.1 s steps.\n- Remove all audio, or mute single clips.\n- Shape: Original keeps the first clip's exact shape and size (great for vertical screen recordings), or pick 9:16, 16:9, 1:1, 4:5, 3:4, 4:3 or 21:9.\n- Per clip: Fit with coloured bars or Fill and crop, zoom, position, rotate, flip.\n- Export HEVC or H.264 MP4 up to 4K, then save to Photos or share.",
+          "downloadURL": "https://github.com/shotnine/vertvid/releases/download/v1.0.0/VertVid-1.0.0.ipa",
+          "size": 1258794,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "energiCAN 1.0.24",
+      "identifier": "release-1.0.24",
+      "caption": "iOS 1.0.24 (48). The Android APK for this version follows later.",
+      "date": "2026-12-11",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.24"
+    },
+    {
+      "title": "Vertical Video Editor 1.4.0",
+      "identifier": "release-1.4.0",
+      "caption": "Layers, lanes, swipe to split, drag to trash**",
+      "date": "2026-12-11",
+      "tintColor": "#E8475A",
+      "appID": "com.shotnine.vertvid",
+      "notify": true,
+      "url": "https://github.com/shotnine/vertvid/releases/tag/v1.4.0"
+    },
+    {
+      "title": "Vertical Video Editor 1.3.0",
+      "identifier": "release-1.3.0",
+      "caption": "Transitions, text, music and looks**",
+      "date": "2026-12-11",
+      "tintColor": "#E8475A",
+      "appID": "com.shotnine.vertvid",
+      "notify": true,
+      "url": "https://github.com/shotnine/vertvid/releases/tag/v1.3.0"
+    },
+    {
+      "title": "Vertical Video Editor 1.2.0",
+      "identifier": "release-1.2.0",
+      "caption": "Exact sizes, App Store previews and easy positioning**",
+      "date": "2026-12-11",
+      "tintColor": "#E8475A",
+      "appID": "com.shotnine.vertvid",
+      "notify": true,
+      "url": "https://github.com/shotnine/vertvid/releases/tag/v1.2.0"
+    },
+    {
+      "title": "Vertical Video Editor 1.1.0",
+      "identifier": "release-1.1.0",
+      "caption": "New: an iMovie-style timeline editor**",
+      "date": "2026-12-11",
+      "tintColor": "#E8475A",
+      "appID": "com.shotnine.vertvid",
+      "notify": true,
+      "url": "https://github.com/shotnine/vertvid/releases/tag/v1.1.0"
+    },
+    {
+      "title": "Vertical Video Editor 1.0.1",
+      "identifier": "release-1.0.1",
+      "caption": "The app is now called VertVid on the home screen and in Settings (it was cut off as \"Vertical Vide…\").",
+      "date": "2026-12-11",
+      "tintColor": "#E8475A",
+      "appID": "com.shotnine.vertvid",
+      "notify": true,
+      "url": "https://github.com/shotnine/vertvid/releases/tag/v1.0.1"
+    },
+    {
+      "title": "Vertical Video Editor 1.0.0",
+      "identifier": "release-1.0.0",
+      "caption": "First release**",
+      "date": "2026-12-11",
+      "tintColor": "#E8475A",
+      "appID": "com.shotnine.vertvid",
+      "notify": true,
+      "url": "https://github.com/shotnine/vertvid/releases/tag/v1.0.0"
+    },
+    {
+      "title": "energiCAN 1.0.23",
+      "identifier": "release-1.0.23",
+      "caption": "ABRP live data** (Settings → Data → ABRP live data): sends the bike's charge level, power, speed, charging/DC/parked sta",
+      "date": "2026-12-10",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.23"
+    },
+    {
+      "title": "energiCAN 1.0.21",
+      "identifier": "release-1.0.21",
+      "caption": "Charge finish card: shows the bike's own estimate (\"Bike's estimate to 100 %\", DC: to 80 %), without the dash's 9 h 59 m",
+      "date": "2026-12-08",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.21"
+    },
+    {
+      "title": "energiCAN 1.0.20",
+      "identifier": "release-1.0.20",
+      "caption": "All signals → Export snapshot: saves a date- and time-stamped file with every signal, the app's charge figures and the l",
+      "date": "2026-12-08",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.20"
+    },
+    {
+      "title": "energiCAN 1.0.19",
+      "identifier": "release-1.0.19",
+      "caption": "Exit energiCAN button (connect sheet and bottom of Settings): disconnects, ends the Live Activity and closes the app. A ",
+      "date": "2026-12-08",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.19"
+    },
+    {
+      "title": "energiCAN 1.0.18",
+      "identifier": "release-1.0.18",
+      "caption": "Charge screen: tap the power figure to switch between Battery (power into the pack) and Charger (the onboard charger's o",
+      "date": "2026-12-08",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.18"
+    },
+    {
+      "title": "energiCAN 1.0.17",
+      "identifier": "release-1.0.17",
+      "caption": "Charge finish card reacts faster: charge power is now averaged over about 15 s instead of a minute, and it jumps to the ",
+      "date": "2026-12-08",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.17"
+    },
+    {
+      "title": "energiCAN 1.0.16",
+      "identifier": "release-1.0.16",
+      "caption": "Charge screen: new \"Charge finish\" card with the estimated time the charge reaches its target.",
+      "date": "2026-12-08",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.16"
+    },
+    {
+      "title": "energiCAN 1.0.15",
+      "identifier": "release-1.0.15",
+      "caption": "New in 1.0.15**",
+      "date": "2026-12-07",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.15"
+    },
+    {
+      "title": "energiCAN 1.0.14",
+      "identifier": "release-1.0.14",
+      "caption": "New in 1.0.14**",
+      "date": "2026-12-07",
+      "tintColor": "#30D158",
+      "appID": "com.shotnine.energican",
+      "notify": true,
+      "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.14"
+    }
+  ]
+}
