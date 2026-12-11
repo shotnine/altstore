@@ -6,6 +6,8 @@ import json, os, urllib.request
 SOURCES = [
     "shotnine/energiCAN:altstore/source.json",
     "shotnine/vertvid:altstore/source.json",
+    "shotnine/pocketfin:altstore/source.json",
+    "shotnine/ScrollStitch:altstore/source.json",
 ]
 
 def fetch(spec):

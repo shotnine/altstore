@@ -8,7 +8,9 @@
   "tintColor": "#30D158",
   "featuredApps": [
     "com.shotnine.energican",
-    "com.shotnine.vertvid"
+    "com.shotnine.vertvid",
+    "com.shotnine.pocketfin",
+    "com.shotnine.scrollstitch"
   ],
   "apps": [
     {
@@ -229,6 +231,108 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "Pocketfin",
+      "bundleIdentifier": "com.shotnine.pocketfin",
+      "developerName": "shotnine",
+      "subtitle": "A Jellyfin-compatible media server on your iPhone",
+      "localizedDescription": "Pocketfin runs a media server on your iPhone that speaks the Jellyfin API, so Jellyfin apps on your other devices can browse and play what's on your phone.\n\n• Libraries from folders: Movies, Shows, Music, and anything else as a folder view.\n• Reads names like \"Movie (2019)\" and \"S01E02\", .nfo files, local posters and fanart, music tags and album art.\n• Streams files as they are, with seeking. External subtitles (.srt, .vtt, .ass).\n• Resume points, watched status, favourites, Continue Watching and Next Up.\n• Username and password sign-in; optional background mode to keep serving with the screen off.\n\nNo transcoding: the player app has to support the file's format (Infuse, Swiftfin and Findroid play almost everything). Unofficial: not made or endorsed by the Jellyfin project.",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/pocketfin/main/Support/AppIcon.png",
+      "tintColor": "#2FB6C9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Pocketfin serves your media to Jellyfin apps on your local network."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-07",
+          "localizedDescription": "- New per-device option to fit vertical videos on TVs that stretch them (e.g. Samsung Tizen). Devices with it on get a 16:9 H.264 copy of portrait and square videos, with black bars at the sides. The copy is made once on the phone and cached.",
+          "downloadURL": "https://github.com/shotnine/pocketfin/releases/download/v1.0.2/Pocketfin-1.0.2.ipa",
+          "size": 3477244,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-07",
+          "localizedDescription": "**Fixed in 1.0.1**\n\n- Vertical videos recorded on a phone are no longer stretched. Pocketfin now reports them at the size they're shown (for example 1080×1920, 9:16) instead of the landscape size they're stored at. Their thumbnails keep the portrait shape too.\n- Pocketfin re-reads your files once after updating so existing videos are fixed. On a big library the first scan takes a little longer.",
+          "downloadURL": "https://github.com/shotnine/pocketfin/releases/download/v1.0.1/Pocketfin-1.0.1.ipa",
+          "size": 3389260,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-07",
+          "localizedDescription": "**First release**\n\n- Runs a Jellyfin-compatible server on your iPhone. Add it in a Jellyfin app with the address shown in Pocketfin (port 8096).\n- Copy media with the Files app → On My iPhone → Pocketfin, into the Movies, Shows, Music or Videos folders.\n- Direct play only (no transcoding). External subtitles, resume points, watched status, favourites, Next Up.\n- Turn on \"Keep running in background\" to keep serving with the screen off (uses more battery).\n- Default sign-in is `admin` with no password. Set a password in the app.\n\nNot yet tested with every Jellyfin client. If an app can't connect or play, open an issue with the client name and what the Activity list in Pocketfin shows.",
+          "downloadURL": "https://github.com/shotnine/pocketfin/releases/download/v1.0.0/Pocketfin-1.0.0.ipa",
+          "size": 3384700,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "ScrollStitch",
+      "bundleIdentifier": "com.shotnine.scrollstitch",
+      "developerName": "Ronny Cao (sideload build by shotnine)",
+      "subtitle": "Stitch screenshots into one long screenshot",
+      "localizedDescription": "Turn a long page into one image.\n\n• Screenshots: pick overlapping screenshots (up to 100) in order; ScrollStitch finds the overlaps and joins them.\n• Recording: record your screen while scrolling, import the video, and it picks frames and stitches them.\n• Trim top and bottom, adjust seams, then save to Photos or export PNG / PDF.\n\nEverything is processed on the device. Original app by Ronny Cao (github.com/autumncry/ScrollStitch, MIT).",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/ScrollStitch/main/Support/AppIcon.png",
+      "tintColor": "#3A7BF6",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "ScrollStitch imports screenshots and screen recordings that you select so it can build long screenshots locally.",
+          "NSPhotoLibraryAddUsageDescription": "ScrollStitch saves stitched long screenshots back to your photo library when you ask it to."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-07",
+          "localizedDescription": "**PDF export**\n\n- New PNG and PDF buttons next to Stitch on the main screen, and in Review.\n- The PDF keeps the full resolution and uses a few long pages (about 2 pages for 50 screenshots) instead of many letter-size pages.\n- Use the share sheet to save it to Files or send it anywhere.",
+          "downloadURL": "https://github.com/shotnine/ScrollStitch/releases/download/v0.1.4/ScrollStitch-0.1.4.ipa",
+          "size": 1120893,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-07",
+          "localizedDescription": "**Fixed: saved image was black**\n\n- Save to Photos now saves the PNG itself, so very tall long screenshots are no longer lost when Photos converts them to JPEG.\n- Images are made in standard 8-bit colour (uses half the memory and opens in every viewer).\n- After saving, the status shows the image size in pixels.",
+          "downloadURL": "https://github.com/shotnine/ScrollStitch/releases/download/v0.1.3/ScrollStitch-0.1.3.ipa",
+          "size": 1075453,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-07",
+          "localizedDescription": "**Fixed: screenshots wouldn't stitch** (\"StitchingError error 1\")\n\n- Screenshots from Safari now stitch: ScrollStitch finds how far the page scrolled between each pair and leaves out the status bar and toolbars at the seams.\n- The toolbar at the bottom of the last screenshot is cropped (adjust in Review).\n- If two screenshots don't overlap, they're joined end to end and the app tells you which ones, instead of failing.\n- Faster and lighter with many screenshots.",
+          "downloadURL": "https://github.com/shotnine/ScrollStitch/releases/download/v0.1.2/ScrollStitch-0.1.2.ipa",
+          "size": 1054725,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-07",
+          "localizedDescription": "**First sideload build** of [autumncry/ScrollStitch](https://github.com/autumncry/ScrollStitch)\n\n- Stitch overlapping screenshots (pick up to 100, in order) or a scrolling screen recording into one long screenshot.\n- Trim, adjust seams, save to Photos or export PNG / PDF. All processing on device.\n- English by default; Chinese is in Settings.",
+          "downloadURL": "https://github.com/shotnine/ScrollStitch/releases/download/v0.1.1/ScrollStitch-0.1.1.ipa",
+          "size": 1037829,
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ],
   "news": [
@@ -391,6 +495,76 @@
       "appID": "com.shotnine.energican",
       "notify": true,
       "url": "https://github.com/shotnine/energiCAN/releases/tag/v1.0.14"
+    },
+    {
+      "title": "Pocketfin 1.0.2",
+      "identifier": "release-1.0.2",
+      "caption": "New per-device option to fit vertical videos on TVs that stretch them (e.g. Samsung Tizen). Devices with it on get a 16:",
+      "date": "2026-12-07",
+      "tintColor": "#2FB6C9",
+      "appID": "com.shotnine.pocketfin",
+      "notify": true,
+      "url": "https://github.com/shotnine/pocketfin/releases/tag/v1.0.2"
+    },
+    {
+      "title": "Pocketfin 1.0.1",
+      "identifier": "release-1.0.1",
+      "caption": "Fixed in 1.0.1**",
+      "date": "2026-12-07",
+      "tintColor": "#2FB6C9",
+      "appID": "com.shotnine.pocketfin",
+      "notify": true,
+      "url": "https://github.com/shotnine/pocketfin/releases/tag/v1.0.1"
+    },
+    {
+      "title": "Pocketfin 1.0.0",
+      "identifier": "release-1.0.0",
+      "caption": "First release**",
+      "date": "2026-12-07",
+      "tintColor": "#2FB6C9",
+      "appID": "com.shotnine.pocketfin",
+      "notify": true,
+      "url": "https://github.com/shotnine/pocketfin/releases/tag/v1.0.0"
+    },
+    {
+      "title": "ScrollStitch 0.1.4",
+      "identifier": "release-0.1.4",
+      "caption": "PDF export**",
+      "date": "2026-12-07",
+      "tintColor": "#3A7BF6",
+      "appID": "com.shotnine.scrollstitch",
+      "notify": true,
+      "url": "https://github.com/shotnine/ScrollStitch/releases/tag/v0.1.4"
+    },
+    {
+      "title": "ScrollStitch 0.1.3",
+      "identifier": "release-0.1.3",
+      "caption": "Fixed: saved image was black**",
+      "date": "2026-12-07",
+      "tintColor": "#3A7BF6",
+      "appID": "com.shotnine.scrollstitch",
+      "notify": true,
+      "url": "https://github.com/shotnine/ScrollStitch/releases/tag/v0.1.3"
+    },
+    {
+      "title": "ScrollStitch 0.1.2",
+      "identifier": "release-0.1.2",
+      "caption": "Fixed: screenshots wouldn't stitch** (\"StitchingError error 1\")",
+      "date": "2026-12-07",
+      "tintColor": "#3A7BF6",
+      "appID": "com.shotnine.scrollstitch",
+      "notify": true,
+      "url": "https://github.com/shotnine/ScrollStitch/releases/tag/v0.1.2"
+    },
+    {
+      "title": "ScrollStitch 0.1.1",
+      "identifier": "release-0.1.1",
+      "caption": "First sideload build** of [autumncry/ScrollStitch](https://github.com/autumncry/ScrollStitch)",
+      "date": "2026-12-07",
+      "tintColor": "#3A7BF6",
+      "appID": "com.shotnine.scrollstitch",
+      "notify": true,
+      "url": "https://github.com/shotnine/ScrollStitch/releases/tag/v0.1.1"
     }
   ]
 }

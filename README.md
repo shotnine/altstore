@@ -4,6 +4,8 @@ All of shotnine's sideloadable iPhone apps in one source:
 
 - [energiCAN](https://github.com/shotnine/energiCAN): unofficial live dashboard for Energica motorcycles
 - [Vertical Video Editor](https://github.com/shotnine/vertvid): join, trim and mute videos
+- [Pocketfin](https://github.com/shotnine/pocketfin): a Jellyfin-compatible media server on your iPhone
+- [ScrollStitch](https://github.com/shotnine/ScrollStitch): fork of autumncry/ScrollStitch, built for sideloading
 
 Add this URL in AltStore or SideStore (Sources → +):
 
