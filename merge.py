@@ -9,6 +9,7 @@ SOURCES = [
     "shotnine/pocketfin:altstore/source.json",
     "shotnine/ScrollStitch:altstore/source.json",
     "shotnine/unmix:altstore/source.json",
+    "shotnine/quietkeys:altstore/source.json",
 ]
 
 def fetch(spec):
