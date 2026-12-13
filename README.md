@@ -6,6 +6,7 @@ All of shotnine's sideloadable iPhone apps in one source:
 - [Vertical Video Editor](https://github.com/shotnine/vertvid): join, trim and mute videos
 - [Pocketfin](https://github.com/shotnine/pocketfin): a Jellyfin-compatible media server on your iPhone
 - [ScrollStitch](https://github.com/shotnine/ScrollStitch): fork of autumncry/ScrollStitch, built for sideloading
+- [Unmix](https://github.com/shotnine/unmix): vocal remover with Ultimate Vocal Remover's MDX-Net models
 
 Add this URL in AltStore or SideStore (Sources → +):
 
