@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.8.0",
+          "buildVersion": "10",
+          "date": "2026-12-25",
+          "localizedDescription": "A Website tab with a schedule you can really scroll and zoom.\n\n- New Website tab: sign in, and the schedule shows as a clean page that scrolls in every direction, with dates and full names always in view.\n- Pinch or use the buttons to zoom without breaking the layout. Turn the phone sideways to see more days.\n- Tap any shift for its details. Sort by position, name or shift.\n- Full Site is one tap away, and Import to App still brings everyone into the app.\n- Trades and Open Shifts now share the Shifts tab.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.8.0/KPSched-0.8.0.ipa",
+          "size": 4883581,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.7.0",
           "buildVersion": "9",
           "date": "2026-12-25",
