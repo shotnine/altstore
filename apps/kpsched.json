@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "6",
+          "date": "2026-12-25",
+          "localizedDescription": "See your whole unit, read from your employer's scheduling website.\n\n- Schedule > Everyone > globe button: enter your scheduling website's address once, sign in there, and open the self-schedule page that lists everyone. Then tap Use This Schedule.\n- The full period loads into the same week and day views, with full names, sorting and search.\n- Day view now lists who marked themselves available for extra shifts that day.\n\nYou sign in on the website itself, so the app never sees that password. Coworkers' schedules are kept only while the app is open.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.5.0/KPSched-0.5.0.ipa",
+          "size": 4596261,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "5",
           "date": "2026-12-25",
