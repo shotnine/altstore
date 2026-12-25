@@ -588,7 +588,7 @@
       "bundleIdentifier": "com.shotnine.shiftviewer",
       "developerName": "shotnine",
       "subtitle": "Your work schedule, simplified",
-      "localizedDescription": "A simple viewer for your own work schedule, with one-tap updates to your iPhone calendar. Needs an existing work login.\n\nUnofficial. Not made or endorsed by any employer or scheduling provider. This version only reads your schedule.",
+      "localizedDescription": "A simple viewer for your own work schedule, with one-tap updates to your iPhone calendar. Needs an existing work login.\n\nUnofficial. Not made or endorsed by any employer or scheduling provider. It asks you to confirm before sending any request.",
       "iconURL": "https://raw.githubusercontent.com/shotnine/altstore/refs/heads/main/apps/kpsched.png",
       "tintColor": "#5B5BD6",
       "category": "utilities",
@@ -601,6 +601,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-25",
+          "localizedDescription": "Trades, open shifts, time off and a better calendar.\n\n- Trades: see requests, accept, decline or withdraw them, and offer one of your shifts for a coworker's.\n- Open Shifts: browse the next six weeks by day, evening or night, and request one.\n- Time Off: see your PTO balances, and enter times you can't work.\n- Calendar: sun and moon icons, a coloured dot for each item, and optional pending dots and hour totals.\n- Touch and hold a shift to rename it everywhere, including your iPhone calendar. Revert any time.\n- Optional automatic iPhone calendar updates.\n- Light, dark or system theme, with a choice of accent colours.\n\nNew in this version: the app can send real requests to your employer. It always asks you to confirm first.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.2.0/KPSched-0.2.0.ipa",
+          "size": 2708101,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "1",
