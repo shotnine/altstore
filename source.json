@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.6.0",
+          "buildVersion": "7",
+          "date": "2026-12-25",
+          "localizedDescription": "Everyone now starts from the scheduling website, made easier to use on a phone.\n\n- Schedule > Everyone opens the website for you. Sign in, and the app tries to open the schedule page by itself.\n- Tap Import to App to bring everyone into the week and day views.\n- The sign-in page fits the phone, and zooming no longer rearranges the site's pages.\n- Pop-up windows from the site open on top, with a button to close them.\n- The menu has Open Schedule, Back, Start Over and Reload.\n\nYou sign in on the website itself, so the app never sees that password. Coworkers' schedules are kept only while the app is open.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.6.0/KPSched-0.6.0.ipa",
+          "size": 4682797,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.0",
           "buildVersion": "6",
           "date": "2026-12-25",
