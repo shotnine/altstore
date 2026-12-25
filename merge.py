@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds source.json, the combined "shotnine" AltStore / SideStore source, from each app's own
-source (listed in SOURCES). Apps, news and featured apps are merged; news is newest first."""
+source (listed in SOURCES; plain file names are read from this repo). Apps, news and featured apps are merged; news is newest first."""
 import json, os, urllib.request
 
 SOURCES = [
@@ -10,9 +10,13 @@ SOURCES = [
     "shotnine/ScrollStitch:altstore/source.json",
     "shotnine/unmix:altstore/source.json",
     "shotnine/quietkeys:altstore/source.json",
+    "apps/kpsched.json",
 ]
 
 def fetch(spec):
+    if ":" not in spec:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), spec)) as f:
+            return json.load(f)
     repo, path = spec.split(":", 1)
     # The contents API is never stale, unlike raw.githubusercontent.com (cached for minutes).
     req = urllib.request.Request(f"https://api.github.com/repos/{repo}/contents/{path}?ref=main",
@@ -26,8 +30,8 @@ def fetch(spec):
 out = {
     "name": "shotnine",
     "identifier": "io.github.shotnine.source",
-    "subtitle": "Free, open-source iPhone apps",
-    "description": "All of shotnine's sideloadable apps in one source. Each app is open source on GitHub.",
+    "subtitle": "Free iPhone apps",
+    "description": "All of shotnine's sideloadable apps in one source. Most are open source on GitHub.",
     "iconURL": "https://github.com/shotnine.png",
     "website": "https://github.com/shotnine",
     "tintColor": "#30D158",
