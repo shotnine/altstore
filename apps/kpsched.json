@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "buildVersion": "3",
+          "date": "2026-12-25",
+          "localizedDescription": "Calendar events, clearer pending dots, better trade search and new locks.\n\n- Add calendar events by pay code (vacation, education time and so on) for one or several days, with hours and a reason. Use the + button, or tap a day.\n- Pending items now have outlined dots: a lighter shade of their colour, gray, purple or hidden. More kinds of pending items are recognised.\n- Tap a day to trade a shift on it. Search one day to two weeks, by unit or coworker name.\n- Lock the app with a PIN or a drawn pattern, with Face ID as an option.\n- Settings shows whether your employer allows clocking in by phone.\n\nCalendar events are real requests to your employer.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.3.0/KPSched-0.3.0.ipa",
+          "size": 3445253,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "2",
           "date": "2026-12-25",
