@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.3.1",
+          "buildVersion": "4",
+          "date": "2026-12-25",
+          "localizedDescription": "Fix: trade search is no longer hidden.\n\n- Trades tab: tap Find a Trade, pick one of your shifts, then search by dates, unit or coworker.\n- Trade options now show on every confirmed upcoming shift. If your account or a shift is marked as not tradable, the app says so instead of hiding the button.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.3.1/KPSched-0.3.1.ipa",
+          "size": 3468029,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "3",
           "date": "2026-12-25",
