@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.10.0",
+          "buildVersion": "12",
+          "date": "2026-12-25",
+          "localizedDescription": "Clean up your iPhone calendar, and a dark splash screen.\n\n- Settings > Delete Calendar Entries: delete all the shifts KPSched added, or just the ones you pick. Picked ones stay deleted when the calendar updates, and you can restore them.\n- New dark splash screen based on the app icon.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.10.0/KPSched-0.10.0.ipa",
+          "size": 5568310,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.0",
           "buildVersion": "11",
           "date": "2026-12-25",
