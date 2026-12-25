@@ -589,7 +589,7 @@
       "developerName": "shotnine",
       "subtitle": "Your work schedule, simplified",
       "localizedDescription": "A simple viewer for your own work schedule, with one-tap updates to your iPhone calendar. Needs an existing work login.\n\nUnofficial. Not made or endorsed by any employer or scheduling provider. This version only reads your schedule.",
-      "iconURL": "https://raw.githubusercontent.com/shotnine/altstore/main/apps/kpsched.png",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/altstore/refs/heads/main/apps/kpsched.png",
       "tintColor": "#5B5BD6",
       "category": "utilities",
       "screenshots": [],
