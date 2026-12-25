@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "5",
+          "date": "2026-12-25",
+          "localizedDescription": "See everyone's schedule, with full first names.\n\n- Schedule tab: switch from Mine to Everyone at the top.\n- Week: one row per person, colour coded by day, evening and night, with the whole week on one screen and a count of people working each day.\n- Day: everyone working that day with full names and times, plus who isn't working that day.\n- Sort by position, shift, first name, last name, start time or most hours, in either order.\n- Search by name or role, change weeks, and pick a unit.\n\nIf your account can't open the whole unit's schedule, the app shows the people who overlap your own shifts instead. Coworkers' schedules aren't saved on your phone.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.4.0/KPSched-0.4.0.ipa",
+          "size": 4184381,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.1",
           "buildVersion": "4",
           "date": "2026-12-25",
