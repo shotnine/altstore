@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.6.1",
+          "buildVersion": "8",
+          "date": "2026-12-25",
+          "localizedDescription": "Full names on the scheduling website too.\n\n- On the website's schedule page, the name column now widens to fit the longest name instead of cutting names off with \"...\".",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.6.1/KPSched-0.6.1.ipa",
+          "size": 4682797,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.6.0",
           "buildVersion": "7",
           "date": "2026-12-25",
