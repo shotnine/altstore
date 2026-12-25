@@ -1,8 +1,8 @@
 {
   "name": "shotnine",
   "identifier": "io.github.shotnine.source",
-  "subtitle": "Free, open-source iPhone apps",
-  "description": "All of shotnine's sideloadable apps in one source. Each app is open source on GitHub.",
+  "subtitle": "Free iPhone apps",
+  "description": "All of shotnine's sideloadable apps in one source. Most are open source on GitHub.",
   "iconURL": "https://github.com/shotnine.png",
   "website": "https://github.com/shotnine",
   "tintColor": "#30D158",
@@ -12,7 +12,8 @@
     "com.shotnine.pocketfin",
     "com.shotnine.scrollstitch",
     "com.shotnine.unmix",
-    "com.shotnine.quietkeys"
+    "com.shotnine.quietkeys",
+    "com.shotnine.shiftviewer"
   ],
   "apps": [
     {
@@ -578,6 +579,35 @@
           "localizedDescription": "First release: an iOS port of FUTO Keyboard's typing engine, with barcode and NFC scanning.\n\n- Autocorrect and suggestions from FUTO's dictionaries (English, French, German, Spanish, Italian, Portuguese, Russian); QWERTY, AZERTY and QWERTZ.\n- Swipe typing.\n- Next-word predictions and context-aware corrections from FUTO's transformer model (English).\n- Voice typing with FUTO's whisper model, on the phone.\n- Scan a barcode, QR code or NFC tag from the keyboard's toolbar; the keyboard types the result when you come back (optionally pressing Return).\n- Emoji, clipboard history, space-bar cursor, long-press accents, double-space period.\n\nTwo IPAs: QuietKeys-0.1.0-no-nfc.ipa (free Apple ID, used by the AltStore source) and QuietKeys-0.1.0.ipa (adds NFC, needs a paid developer account).\nEarly version, not yet tried on a phone. After installing, add the keyboard in Settings › General › Keyboard › Keyboards and turn on Allow Full Access.",
           "downloadURL": "https://github.com/shotnine/quietkeys/releases/download/v0.1.0/QuietKeys-0.1.0-no-nfc.ipa",
           "size": 88391995,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "KPSched",
+      "bundleIdentifier": "com.shotnine.shiftviewer",
+      "developerName": "shotnine",
+      "subtitle": "Your work schedule, simplified",
+      "localizedDescription": "A simple viewer for your own work schedule, with one-tap updates to your iPhone calendar. Needs an existing work login.\n\nUnofficial. Not made or endorsed by any employer or scheduling provider. This version only reads your schedule.",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/altstore/main/apps/kpsched.png",
+      "tintColor": "#5B5BD6",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "Adds your shifts to their own calendar and keeps them up to date.",
+          "NSFaceIDUsageDescription": "Unlocks your schedule."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-25",
+          "localizedDescription": "First test version.\n\n- See your posted shifts in a month calendar and a list.\n- Copy your shifts to a separate \"Work Shifts\" calendar on your iPhone, and update it with one tap.\n- The last loaded schedule is available offline.\n- Locked with Face ID or your passcode. Your login stays in the iPhone Keychain.\n- Read-only: it can't request, trade or change shifts.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.1.0/KPSched-0.1.0.ipa",
+          "size": 1156445,
           "minOSVersion": "17.0"
         }
       ]
