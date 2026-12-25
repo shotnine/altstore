@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.9.0",
+          "buildVersion": "11",
+          "date": "2026-12-25",
+          "localizedDescription": "The whole website is easier to get around, and your shifts can have a web link.\n\n- Full Site: pages open out to their full size, so they scroll and zoom as one page instead of inside small boxes.\n- New Site Menu lists the website's own pages and links, with search. Back and Forward are at the bottom.\n- Optional Web Calendar in Settings: a private link you can subscribe to from Google Calendar, Outlook or another device. It uses your own GitHub account, and turning it off deletes it.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.9.0/KPSched-0.9.0.ipa",
+          "size": 5324973,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.8.0",
           "buildVersion": "10",
           "date": "2026-12-25",
