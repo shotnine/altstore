@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.11.0",
+          "buildVersion": "13",
+          "date": "2026-12-25",
+          "localizedDescription": "Better icons, a smaller list, quicker sign-in, and a splash screen that stays dark.\n\n- Sun and moon icons now replace the dots on the calendar. Training and education time gets its own icon, which you can choose in Settings.\n- Zoom out the list under the calendar to fit more shifts: pinch, or use the magnifier buttons.\n- Pending shifts in your calendars are marked with ~ by default. Change the mark, or put it after the name, in Settings.\n- Pay codes show their short form. Switch to full names any time.\n- Optional: keep your login after signing out, and fill in the website's sign-in form after Face ID.\n- Scan a barcode to enter your username.\n- The launch screen no longer flashes white.\n- Add Calendar Event now sends your schedule's version like the official app does, and shows the server's reason if it refuses.\n- PTO balances fall back to the last pay period that has numbers, with its date.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.11.0/KPSched-0.11.0.ipa",
+          "size": 6054506,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.10.0",
           "buildVersion": "12",
           "date": "2026-12-25",
