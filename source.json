@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-25",
+          "localizedDescription": "Tap a recording to sing along: it opens straight to full-screen lyrics.\n\n- Tapping a recording plays it and shows its lyrics, in large lines that follow your singing.\n- The controls fade while it plays. Tap or scroll back to bring them up.\n- Tap the cover to switch between it and the lyrics.\n- Tapping the recording that's already playing opens it without starting over.",
+          "downloadURL": "https://github.com/shotnine/encore/releases/download/v0.1.1/Encore-0.1.1.ipa",
+          "size": 2944502,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-25",
@@ -645,6 +654,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Encore 0.1.1",
+      "identifier": "release-0.1.1",
+      "caption": "Tap a recording to sing along: it opens straight to full-screen lyrics.",
+      "date": "2026-12-25",
+      "tintColor": "#FF4F7B",
+      "appID": "com.shotnine.encore",
+      "notify": true,
+      "url": "https://github.com/shotnine/encore/releases/tag/v0.1.1"
+    },
     {
       "title": "Encore 0.1.0",
       "identifier": "release-0.1.0",
