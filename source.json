@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.12.1",
+          "buildVersion": "15",
+          "date": "2026-12-25",
+          "localizedDescription": "Add Calendar Event now recognizes the website's Add Calendar button, so the form should open by itself.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.12.1/KPSched-0.12.1.ipa",
+          "size": 6142218,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.12.0",
           "buildVersion": "14",
           "date": "2026-12-25",
