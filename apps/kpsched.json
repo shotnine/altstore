@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.15.0",
+          "buildVersion": "18",
+          "date": "2026-12-25",
+          "localizedDescription": "- After you save a calendar event on the website, the app goes back to your schedule, refreshes, and shows the new entry. If it isn't there yet, it tells you.\n- A loading screen shows during the first sync and after a save. You can hide it.\n- Pinch the event list to shrink it. The smallest size hides the calendar, so events fill the screen.\n- The splash screen no longer flashes white around the icon in light mode.\n- PTO balances can come from the website, which has the right numbers. Tap Get Balances from Website in Time Off.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.15.0/KPSched-0.15.0.ipa",
+          "size": 6541322,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.14.0",
           "buildVersion": "17",
           "date": "2026-12-25",
