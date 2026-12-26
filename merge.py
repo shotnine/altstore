@@ -11,7 +11,7 @@ SOURCES = [
     "shotnine/unmix:altstore/source.json",
     "shotnine/quietkeys:altstore/source.json",
     "shotnine/encore:altstore/source.json",
-    "shotnine/datum:altstore/source.json",
+    "shotnine/3ddatum:altstore/source.json",
     "shotnine/tandem:altstore/source.json",
     "apps/kpsched.json",
 ]
