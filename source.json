@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.22.2",
+          "buildVersion": "31",
+          "date": "2026-12-25",
+          "localizedDescription": "Everyone view:\n\n- Loading everyone from the website in the background is more reliable, and it tries again if the page doesn't open.\n- If it can't load, it says why instead of showing only the people who overlap your shifts. You can still choose that list.\n- Load It When the App Opens turns on automatic website sign-in, so everyone is ready at launch.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.22.2/KPSched-0.22.2.ipa",
+          "size": 8040079,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.22.1",
           "buildVersion": "30",
           "date": "2026-12-25",
