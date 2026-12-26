@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.21.0",
+          "buildVersion": "28",
+          "date": "2026-12-25",
+          "localizedDescription": "- The first screen has Open Work Website, which goes straight to the website's own sign-in page without saving a login in the app.\n- Add Calendar glows softly. You can turn that off in Settings.\n- Everyone now loads behind a loading screen instead of opening the website. Tap Open Website there if you'd rather watch it or sign in yourself.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.21.0/KPSched-0.21.0.ipa",
+          "size": 7589586,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.20.0",
           "buildVersion": "27",
           "date": "2026-12-25",
