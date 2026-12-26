@@ -589,7 +589,7 @@
       "bundleIdentifier": "com.shotnine.encore",
       "developerName": "shotnine",
       "subtitle": "Your voice memo covers, sorted by song",
-      "localizedDescription": "Encore plays the covers in your voice memos like a music app, and sorts them by what you sing.\n\n• Listens to each recording on your iPhone and puts takes of the same song together, even if none has a name.\n• Shuffle, repeat, queue, playlists, lock screen controls, AirPlay, speed and sleep timer.\n• Playlists that fill themselves with recordings where certain words are sung.\n• Lyrics timed to your own take.\n\niOS doesn't let apps read the Voice Memos library, so Encore plays copies: select recordings in Voice Memos, then Share → Save to Files → On My iPhone → Encore.\n\nListening always happens on the phone. Looking up song names and lyrics is optional; it sends short repeated phrases to lrclib.net.",
+      "localizedDescription": "Encore plays the covers in your voice memos like a music app, and sorts them by what you sing.\n\n• Listens to each recording on your iPhone and puts takes of the same song together, even if none has a name.\n• Shuffle, repeat, queue, playlists, lock screen controls, AirPlay, speed and sleep timer.\n• Playlists that fill themselves with recordings where certain words are sung.\n• Lyrics timed to your own take.\n• Records new takes too, with trimming, cutting, recording over a part, enhance and undo.\n\niOS doesn't let apps read the Voice Memos library, so Encore plays copies: select recordings in Voice Memos, then Share → Save to Files → On My iPhone → Encore.\n\nListening always happens on the phone. Looking up song names and lyrics is optional; it sends short repeated phrases to lrclib.net.",
       "iconURL": "https://raw.githubusercontent.com/shotnine/encore/main/Support/AppIcon.png",
       "tintColor": "#FF4F7B",
       "category": "entertainment",
@@ -597,10 +597,20 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
+          "NSMicrophoneUsageDescription": "Encore records your covers.",
           "NSSpeechRecognitionUsageDescription": "Encore listens to your recordings to sort them by song and show lyrics."
         }
       },
       "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-25",
+          "localizedDescription": "Record and edit your takes in Encore.\n\n- Tap the red button to record. Pause and resume, or move back and record over a part.\n- Open a song and tap Record a New Take: it's filed under that song, with the lyrics on screen while you sing.\n- Trim, cut out a section, undo and redo, on new recordings and on ones you imported.\n- Enhance evens out the volume and cuts rumble, with optional reverb.\n- Undo All Edits brings back the original. Deleted recordings stay in Recently Deleted for 30 days.\n- If the app closes while recording, the take is waiting on Home.\n- Also new: duplicate, skip silence, lossless and stereo recording, and storage sizes in Settings.",
+          "downloadURL": "https://github.com/shotnine/encore/releases/download/v0.2.0/Encore-0.2.0.ipa",
+          "size": 3980181,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.1.1",
           "buildVersion": "2",
@@ -654,6 +664,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Encore 0.2.0",
+      "identifier": "release-0.2.0",
+      "caption": "Record and edit your takes in Encore.",
+      "date": "2026-12-25",
+      "tintColor": "#FF4F7B",
+      "appID": "com.shotnine.encore",
+      "notify": true,
+      "url": "https://github.com/shotnine/encore/releases/tag/v0.2.0"
+    },
     {
       "title": "Encore 0.1.1",
       "identifier": "release-0.1.1",
