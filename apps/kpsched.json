@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.18.3",
+          "buildVersion": "24",
+          "date": "2026-12-25",
+          "localizedDescription": "- After Continue on Website, a see-through loading screen covers the site until your event is filled in.\n- The keyboard stays closed on the filled-in form until you tap a box.\n- Pending shifts are now shown in [brackets] unless you chose your own prefix or suffix.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.18.3/KPSched-0.18.3.ipa",
+          "size": 7221922,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.18.2",
           "buildVersion": "23",
           "date": "2026-12-25",
