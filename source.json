@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.18.2",
+          "buildVersion": "23",
+          "date": "2026-12-25",
+          "localizedDescription": "- Touch and hold works on a single day and shows that day's options.\n- Add Calendar Event scrolls and responds more smoothly.\n- The pay code shows in red until you choose one.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.18.2/KPSched-0.18.2.ipa",
+          "size": 7166090,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.18.1",
           "buildVersion": "22",
           "date": "2026-12-25",
