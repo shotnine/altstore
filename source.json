@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.23.0",
+          "buildVersion": "32",
+          "date": "2026-12-25",
+          "localizedDescription": "Swipe left to go forward and right to go back:\n\n- Everyone: by week, or by day in Day view.\n- Calendars in Schedule and Add Calendar: by month.\n- Schedule with a day selected: swipe below the calendar to change the day.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.23.0/KPSched-0.23.0.ipa",
+          "size": 8168223,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.22.2",
           "buildVersion": "31",
           "date": "2026-12-25",
