@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.12.0",
+          "buildVersion": "14",
+          "date": "2026-12-25",
+          "localizedDescription": "Add Calendar Event now goes through the website's own form.\n\n- Choose the pay code, days, hours and reason in the app. It then opens the website's form and fills it in, and you check it and tap Save there.\n- For several days, it goes through them one at a time.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.12.0/KPSched-0.12.0.ipa",
+          "size": 6142218,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.11.0",
           "buildVersion": "13",
           "date": "2026-12-25",
