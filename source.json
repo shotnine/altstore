@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.17.0",
+          "buildVersion": "20",
+          "date": "2026-12-25",
+          "localizedDescription": "- Pending and renamed shifts can each have a prefix, a suffix or both.\n- Pending shift names are lighter, like their icons. You can turn that off.\n- Website sign-in: the keyboard opens by itself, and your saved login is filled in and sent after Face ID. If the site refuses it, the app won't send it again by itself.\n- Keyboards have a Done button.\n- Signing in always opens your schedule.\n- Touch and hold a day for its options: add a calendar event, trade, or retract a request.\n- Add Calendar Event shows your schedule on its calendar, with a switch to hide it.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.17.0/KPSched-0.17.0.ipa",
+          "size": 6910698,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.16.0",
           "buildVersion": "19",
           "date": "2026-12-25",
