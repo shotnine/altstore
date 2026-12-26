@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.14.0",
+          "buildVersion": "17",
+          "date": "2026-12-25",
+          "localizedDescription": "Adding calendar events through the website is easier.\n\n- The app tries harder to open the form by itself, and remembers the button if you have to tap it once.\n- The form shows only the boxes you're saving, at phone size. Whole Form brings back the rest.\n- A green Save button at the bottom presses the site's own Save.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.14.0/KPSched-0.14.0.ipa",
+          "size": 6319138,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.13.0",
           "buildVersion": "16",
           "date": "2026-12-25",
