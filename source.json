@@ -14,7 +14,7 @@
     "com.shotnine.unmix",
     "com.shotnine.quietkeys",
     "com.shotnine.encore",
-    "com.shotnine.datum",
+    "com.shotnine.3ddatum",
     "com.shotnine.tandem",
     "com.shotnine.shiftviewer"
   ],
@@ -643,29 +643,29 @@
       ]
     },
     {
-      "name": "Datum",
-      "bundleIdentifier": "com.shotnine.datum",
+      "name": "3D Datum",
+      "bundleIdentifier": "com.shotnine.3ddatum",
       "developerName": "shotnine",
       "subtitle": "CAD and 3D scanning",
-      "localizedDescription": "Datum is parametric CAD and 3D scanning for iPhone and iPad. Free, open source, and it works offline.\n\n• Sketch with constraints and dimensions, then extrude, revolve, sweep, loft, fillet, shell, pattern and more.\n• Change any earlier step or named size, and everything after it follows.\n• Scan objects with guided photos or LiDAR, or with the Face ID camera. Remove the table, close holes, and turn the scan into a solid.\n• Measure, section, weigh, and estimate stress.\n• Import STEP, IGES, STL, OBJ, PLY, USDZ and DXF. Export STEP, IGES, 3MF, STL, OBJ, USDZ, drawings and G-code.\n\nThis is an early version: keep a STEP export of anything important. Object capture and LiDAR need a Pro model.",
-      "iconURL": "https://raw.githubusercontent.com/shotnine/datum/main/Support/AppIcon.png",
+      "localizedDescription": "3D Datum is parametric CAD and 3D scanning for iPhone and iPad. Free, open source, and it works offline.\n\n• Sketch with constraints and dimensions, then extrude, revolve, sweep, loft, fillet, shell, pattern and more.\n• Change any earlier step or named size, and everything after it follows.\n• Scan objects with guided photos or LiDAR, or with the Face ID camera. Remove the table, close holes, and turn the scan into a solid.\n• Measure, section, weigh, and estimate stress.\n• Import STEP, IGES, STL, OBJ, PLY, USDZ and DXF. Export STEP, IGES, 3MF, STL, OBJ, USDZ, drawings and G-code.\n\nThis is an early version: keep a STEP export of anything important. Object capture and LiDAR need a Pro model.",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/3ddatum/main/Support/AppIcon.png",
       "tintColor": "#FF9A3D",
       "category": "utilities",
       "screenshots": [],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "Datum uses the camera and depth sensors to scan objects in 3D and to show your designs in your room."
+          "NSCameraUsageDescription": "3D Datum uses the camera and depth sensors to scan objects in 3D and to show your designs in your room."
         }
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "buildVersion": "1",
+          "version": "0.1.1",
+          "buildVersion": "2",
           "date": "2026-12-26",
-          "localizedDescription": "First version: parametric CAD and 3D scanning on iPhone and iPad.\n\n- Sketch with constraints and dimensions. Extrude, revolve, sweep, loft, holes, threads, fillet, chamfer, shell, draft, patterns, mirror, combine and split.\n- Edit any earlier step or named size, and the rest follows.\n- Scan with guided photos, LiDAR or the Face ID camera, clean the scan up, and turn it into a solid.\n- Measure, section, find overlaps, estimate stress.\n- Drawings, 3-axis G-code, AR preview. Opens STEP, IGES, BREP, STL, OBJ, PLY, USDZ and DXF.\n\nThis is an early version. The modelling core is covered by automatic tests, but the screens and scanning have not been tried on a device yet. Keep a STEP export of anything important.",
-          "downloadURL": "https://github.com/shotnine/datum/releases/download/v0.1.0/Datum-0.1.0.ipa",
-          "size": 13990360,
+          "localizedDescription": "Sizes are always at hand, ready for a print request.\n\n- The outer size stays on screen while you model, in mm and inches. Tap it for width, depth and height, or hold it to copy.\n- Select something to see the size of just that body. Scans count too.\n- The home screen shows each design's size. Hold a design to copy it. Designs from 0.1.0 show theirs after you open them once.\n- Export shows the size, can add it to the file name, and puts it in the subject when you send by mail.\n\n**Datum is now called 3D Datum.** It installs as a separate app next to the old one. To bring your designs along: open the new app once, then in Files › On My iPhone copy them from Datum › Designs to 3D Datum › Designs. Check they open before you delete the old app.\n\nThe screens have not been tried on a device yet. Keep a STEP export of anything important.",
+          "downloadURL": "https://github.com/shotnine/3ddatum/releases/download/v0.1.1/3DDatum-0.1.1.ipa",
+          "size": 14050825,
           "minOSVersion": "17.0"
         }
       ]
@@ -730,14 +730,14 @@
   ],
   "news": [
     {
-      "title": "Datum 0.1.0",
-      "identifier": "release-0.1.0",
-      "caption": "First version: parametric CAD and 3D scanning on iPhone and iPad.",
+      "title": "3D Datum 0.1.1",
+      "identifier": "release-0.1.1",
+      "caption": "Sizes are always at hand, ready for a print request.",
       "date": "2026-12-26",
       "tintColor": "#FF9A3D",
-      "appID": "com.shotnine.datum",
+      "appID": "com.shotnine.3ddatum",
       "notify": true,
-      "url": "https://github.com/shotnine/datum/releases/tag/v0.1.0"
+      "url": "https://github.com/shotnine/3ddatum/releases/tag/v0.1.1"
     },
     {
       "title": "Tandem 0.1.0",
