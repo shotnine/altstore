@@ -14,6 +14,7 @@
     "com.shotnine.unmix",
     "com.shotnine.quietkeys",
     "com.shotnine.encore",
+    "com.shotnine.tandem",
     "com.shotnine.shiftviewer"
   ],
   "apps": [
@@ -641,6 +642,32 @@
       ]
     },
     {
+      "name": "Tandem",
+      "bundleIdentifier": "com.shotnine.tandem",
+      "developerName": "shotnine",
+      "subtitle": "File manager with two panes",
+      "localizedDescription": "Tandem is a file manager with two panes, so moving files is one tap.\n\n• Select on one side, tap Copy or Move, or drag across. Undo included; deleted items stay for 30 days.\n• Opens zip, tar and gz archives like folders. Passwords, AES-256, and changes inside zips.\n• PDF tools like pdftk's: reorder, merge, split, rotate, stamp, fill in forms, sign, crop, bookmarks, attachments, passwords.\n• Converts music without loss between FLAC, Apple Lossless, WAV, AIFF and CAF, and compares every copy with the original sample by sample.\n• Converts pictures, videos, documents, CSV, JSON and Markdown.\n• Edits metadata: song tags and covers, photo date and place, video titles, PDF details.\n• Works with iCloud Drive and other folders you add from Files.\n\nEverything happens on your device.",
+      "iconURL": "https://raw.githubusercontent.com/shotnine/tandem/main/Support/AppIcon.png",
+      "tintColor": "#1769E8",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-26",
+          "localizedDescription": "First version: a file manager with two panes.\n\n- Two folders side by side; copy or move across with one tap or by dragging, with undo\n- Opens zip, tar and gz archives like folders, with passwords and changes inside zips\n- PDF tools like pdftk's: reorder, merge, split, rotate, stamp, forms, signatures, crop, bookmarks, attachments, passwords\n- Lossless music conversion between FLAC, Apple Lossless, WAV, AIFF and CAF; every copy is compared with the original\n- Converts pictures, videos, documents, CSV, JSON and Markdown\n- Edits metadata: song tags and covers, photo date and place, video titles, PDF details",
+          "downloadURL": "https://github.com/shotnine/tandem/releases/download/v0.1.0/Tandem-0.1.0.ipa",
+          "size": 5313344,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "KPSched",
       "bundleIdentifier": "com.shotnine.shiftviewer",
       "developerName": "shotnine",
@@ -673,6 +700,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Tandem 0.1.0",
+      "identifier": "release-0.1.0",
+      "caption": "First version: a file manager with two panes.",
+      "date": "2026-12-26",
+      "tintColor": "#1769E8",
+      "appID": "com.shotnine.tandem",
+      "notify": true,
+      "url": "https://github.com/shotnine/tandem/releases/tag/v0.1.0"
+    },
     {
       "title": "Encore 0.2.1",
       "identifier": "release-0.2.1",
