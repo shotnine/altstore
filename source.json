@@ -686,6 +686,15 @@
       },
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-26",
+          "localizedDescription": "- Import buttons for files, folders and photos stay on each side after you use them (can be turned off in Settings)\n- Opens everything 7-Zip does: 7z, rar, xz, bz2, zst, iso, dmg, cab, msi, deb, rpm, wim, disk images, split archives and more\n- Changes files inside 7z, tar, tar.gz, tar.xz, tar.bz2 and wim, not only zip, and saves text files back into the archive\n- Makes 7z (with a password and hidden file names), tar.xz, tar.bz2, wim, gz, xz and bz2\n- Shows STL models with their dimensions, volume and surface, and measures between two points",
+          "downloadURL": "https://github.com/shotnine/tandem/releases/download/v0.2.0/Tandem-0.2.0.ipa",
+          "size": 8460936,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-26",
@@ -738,6 +747,16 @@
       "appID": "com.shotnine.3ddatum",
       "notify": true,
       "url": "https://github.com/shotnine/3ddatum/releases/tag/v0.1.1"
+    },
+    {
+      "title": "Tandem 0.2.0",
+      "identifier": "release-0.2.0",
+      "caption": "Import buttons for files, folders and photos stay on each side after you use them (can be turned off in Settings)",
+      "date": "2026-12-26",
+      "tintColor": "#1769E8",
+      "appID": "com.shotnine.tandem",
+      "notify": true,
+      "url": "https://github.com/shotnine/tandem/releases/tag/v0.2.0"
     },
     {
       "title": "Tandem 0.1.0",
