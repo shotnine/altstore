@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.20.0",
+          "buildVersion": "27",
+          "date": "2026-12-25",
+          "localizedDescription": "- The website's monthly view now fits your screen as one steady page. Open it with My Month in the Website tab's menu.\n- While the website is signed in, everyone's schedule loads in the background. You can turn this off in Settings.\n- The orange outline on Add Calendar is now off by default.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.20.0/KPSched-0.20.0.ipa",
+          "size": 7462274,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.19.0",
           "buildVersion": "26",
           "date": "2026-12-25",
