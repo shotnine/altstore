@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.22.0",
+          "buildVersion": "29",
+          "date": "2026-12-25",
+          "localizedDescription": "- In Everyone, touch and hold a person's name to call or text them. Find a close match in your contacts, choose a contact, or type a number.\n- You see the contact and number before calling or texting, and can save it for next time. Delete saved numbers in Settings.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.22.0/KPSched-0.22.0.ipa",
+          "size": 7949231,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.21.0",
           "buildVersion": "28",
           "date": "2026-12-25",
