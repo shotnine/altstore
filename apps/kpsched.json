@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.24.0",
+          "buildVersion": "33",
+          "date": "2026-12-25",
+          "localizedDescription": "Self Switch from the Everyone view:\n\n- Touch and hold a coworker's upcoming shift, tap Self Switch, and choose which of your shifts they get.\n- Add Calendar opens already filled in with the pay code, day, start time, hours and reason, for you to check before saving.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.24.0/KPSched-0.24.0.ipa",
+          "size": 8366823,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.23.0",
           "buildVersion": "32",
           "date": "2026-12-25",
