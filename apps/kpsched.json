@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.13.0",
+          "buildVersion": "16",
+          "date": "2026-12-25",
+          "localizedDescription": "Adding calendar events takes fewer taps.\n\n- Pick a day, and the pay code list opens by itself if you haven't chosen one yet.\n- Choose a default start time in Settings, or from the form. It's used when an event has a start time.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.13.0/KPSched-0.13.0.ipa",
+          "size": 6223546,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.12.1",
           "buildVersion": "15",
           "date": "2026-12-25",
