@@ -602,6 +602,15 @@
       },
       "versions": [
         {
+          "version": "0.24.1",
+          "buildVersion": "34",
+          "date": "2026-12-25",
+          "localizedDescription": "Self Switch requests and Call or Text leave out TRV, the traveler title, from names.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.24.1/KPSched-0.24.1.ipa",
+          "size": 8367343,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.24.0",
           "buildVersion": "33",
           "date": "2026-12-25",
