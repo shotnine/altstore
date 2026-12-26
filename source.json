@@ -603,6 +603,15 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "buildVersion": "4",
+          "date": "2026-12-25",
+          "localizedDescription": "Fixes playing and saving recordings.\n\n- Recordings made or edited in Encore play and save again. In 0.2.0 both stopped with \"The operation could not be completed\".\n- A take that couldn't be saved in 0.2.0 is still there: update, open Encore and tap Continue on Home.",
+          "downloadURL": "https://github.com/shotnine/encore/releases/download/v0.2.1/Encore-0.2.1.ipa",
+          "size": 3984125,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "3",
           "date": "2026-12-25",
@@ -664,6 +673,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Encore 0.2.1",
+      "identifier": "release-0.2.1",
+      "caption": "Fixes playing and saving recordings.",
+      "date": "2026-12-25",
+      "tintColor": "#FF4F7B",
+      "appID": "com.shotnine.encore",
+      "notify": true,
+      "url": "https://github.com/shotnine/encore/releases/tag/v0.2.1"
+    },
     {
       "title": "Encore 0.2.0",
       "identifier": "release-0.2.0",
