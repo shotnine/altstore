@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.19.0",
+          "buildVersion": "26",
+          "date": "2026-12-25",
+          "localizedDescription": "Add Calendar now works inside the app.\n\n- The website gets ready in the background while you choose. Tap Continue, check the summary, then tap Save. The website only opens if something needs you, or if you pick Review on Website.\n- New setting: Sign In to Website Automatically, when the app opens.\n- Trade is greyed out with the reason when a day or shift can't be traded.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.19.0/KPSched-0.19.0.ipa",
+          "size": 7457458,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.18.4",
           "buildVersion": "25",
           "date": "2026-12-25",
