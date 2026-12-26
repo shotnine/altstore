@@ -8,6 +8,7 @@ All of shotnine's sideloadable iPhone apps in one source:
 - [ScrollStitch](https://github.com/shotnine/ScrollStitch): fork of autumncry/ScrollStitch, built for sideloading
 - [Unmix](https://github.com/shotnine/unmix): vocal remover with Ultimate Vocal Remover's MDX-Net models
 - [Encore](https://github.com/shotnine/encore): voice memo player that sorts covers by the song being sung
+- [Tandem](https://github.com/shotnine/tandem): two-pane file manager with archives, PDF tools, lossless music conversion and metadata editing
 - [QuietKeys](https://github.com/shotnine/quietkeys): private offline keyboard ported from FUTO Keyboard, with barcode and NFC scanning
 
 Add this URL in AltStore or SideStore (Sources → +):
