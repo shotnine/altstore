@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.18.0",
+          "buildVersion": "21",
+          "date": "2026-12-25",
+          "localizedDescription": "Quicker hours and start times in Add Calendar Event.\n\n- Quick buttons: 8 hr, 12 hr, 7:00, :30, AM and PM.\n- Or type them. Times such as 7, 730, 7:30p and 19:30 all work, and update when you press return or leave the box.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.18.0/KPSched-0.18.0.ipa",
+          "size": 7115850,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.17.0",
           "buildVersion": "20",
           "date": "2026-12-25",
