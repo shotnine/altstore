@@ -19,6 +19,15 @@
       },
       "versions": [
         {
+          "version": "0.16.0",
+          "buildVersion": "19",
+          "date": "2026-12-25",
+          "localizedDescription": "Take back a calendar event you requested.\n\n- Tap the day and choose Retract, or open the entry. It works until the request is approved or denied.\n- It shows every day the request covers before you confirm.",
+          "downloadURL": "https://github.com/shotnine/altstore/releases/download/kpsched-v0.16.0/KPSched-0.16.0.ipa",
+          "size": 6657074,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.15.0",
           "buildVersion": "18",
           "date": "2026-12-25",
