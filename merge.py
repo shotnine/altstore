@@ -10,6 +10,7 @@ SOURCES = [
     "shotnine/ScrollStitch:altstore/source.json",
     "shotnine/unmix:altstore/source.json",
     "shotnine/quietkeys:altstore/source.json",
+    "shotnine/encore:altstore/source.json",
     "apps/kpsched.json",
 ]
 
