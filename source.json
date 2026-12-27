@@ -660,6 +660,15 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-27",
+          "localizedDescription": "Easier sketching, menus that get out of the way, and mouse and keyboard support.\n\n- **Sketch in the 3D view.** Draw right on the model from any side. The Flat button looks straight at the sketch, as before. To turn the view, drag the cube, or drag empty space with Select.\n- **Hold to lock.** Rest a thumb on Axis to keep lines level or upright, or on Angle for steps of 15° from the line you start on. A quick tap keeps it on. It also makes rectangles square and steadies points you drag.\n- **See-through menus.** Drag a step's settings by the title to move them, or pull them down to fold them. Swipe the bottom tools away and tap the handle to bring them back. Sheets can be pulled down to a strip.\n- **Mouse.** Right drag turns, middle drag moves, the wheel zooms, and sketches show where a click will land.\n- **Keyboard.** Shift and Option lock the direction. L, R, C, D, E and others pick tools. On an iPad, hold Command for the list.\n- With a flat face selected, Sketch starts on it right away.\n\nThe screens have not been tried on a device yet. Keep a STEP export of anything important.",
+          "downloadURL": "https://github.com/shotnine/3ddatum/releases/download/v0.1.2/3DDatum-0.1.2.ipa",
+          "size": 14125485,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "2",
           "date": "2026-12-26",
@@ -738,6 +747,16 @@
     }
   ],
   "news": [
+    {
+      "title": "3D Datum 0.1.2",
+      "identifier": "release-0.1.2",
+      "caption": "Easier sketching, menus that get out of the way, and mouse and keyboard support.",
+      "date": "2026-12-27",
+      "tintColor": "#FF9A3D",
+      "appID": "com.shotnine.3ddatum",
+      "notify": true,
+      "url": "https://github.com/shotnine/3ddatum/releases/tag/v0.1.2"
+    },
     {
       "title": "3D Datum 0.1.1",
       "identifier": "release-0.1.1",
