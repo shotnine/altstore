@@ -13,6 +13,7 @@ SOURCES = [
     "shotnine/encore:altstore/source.json",
     "shotnine/3ddatum:altstore/source.json",
     "shotnine/tandem:altstore/source.json",
+    "shotnine/ipadrop:altstore/source.json",
     "apps/kpsched.json",
 ]
 
