@@ -706,6 +706,15 @@
       },
       "versions": [
         {
+          "version": "0.3.1",
+          "buildVersion": "4",
+          "date": "2027-01-01",
+          "localizedDescription": "- Print PDFs with a preview: all pages, selected pages or a range\n- Pages per sheet: put 2 to 16 PDF pages on each sheet, also when combining files into one PDF\n- Swipe left on a file to delete it. A long swipe deletes right away, and you can undo it",
+          "downloadURL": "https://github.com/shotnine/tandem/releases/download/v0.3.1/Tandem-0.3.1.ipa",
+          "size": 8915344,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "3",
           "date": "2026-12-30",
@@ -840,6 +849,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Tandem 0.3.1",
+      "identifier": "release-0.3.1",
+      "caption": "Print PDFs with a preview: all pages, selected pages or a range",
+      "date": "2027-01-01",
+      "tintColor": "#1769E8",
+      "appID": "com.shotnine.tandem",
+      "notify": true,
+      "url": "https://github.com/shotnine/tandem/releases/tag/v0.3.1"
+    },
     {
       "title": "TelTail 0.2.0",
       "identifier": "teltail-0.2.0",
