@@ -788,6 +788,15 @@
       },
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-31",
+          "localizedDescription": "- Setting to stop the lights from changing modes by themselves (shuffle). It is off by default in the setup wizard now.\n- No blue: keeps the blue LEDs off.\n- Quick color choices for the side lights.\n- Fix: a zoom of 0 could freeze the module.\n- For modules with the experimental ride lights firmware: colors that follow the throttle, and turn signals.\n\nNot yet tested on a real module. Try the throttle only with the wheels off the ground.",
+          "downloadURL": "https://github.com/shotnine/teltail/releases/download/v0.2.0/TelTail-0.2.0.ipa",
+          "size": 2651459,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-31",
@@ -831,6 +840,16 @@
     }
   ],
   "news": [
+    {
+      "title": "TelTail 0.2.0",
+      "identifier": "teltail-0.2.0",
+      "caption": "Setting to stop the lights from changing modes by themselves (shuffle). It is off by default in the setup wizard now.",
+      "date": "2026-12-31",
+      "tintColor": "#30B0C7",
+      "appID": "com.shotnine.teltail",
+      "notify": true,
+      "url": "https://github.com/shotnine/teltail/releases/tag/v0.2.0"
+    },
     {
       "title": "TelTail 0.1.0",
       "identifier": "teltail-0.1.0",
