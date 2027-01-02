@@ -783,7 +783,7 @@
       "bundleIdentifier": "com.shotnine.teltail",
       "developerName": "shotnine",
       "subtitle": "Controls TelTail skateboard lights",
-      "localizedDescription": "An iPhone version of TelTail Lights, for the TelTail lighting system on electric skateboards. It needs a TelTail module.\n\n• All 18 analog and digital light modes, colors, horn and mode switching\n• Live motor and sensor values with graphs, ESC limits and fault alerts\n• Ride map with speed, distance and CSV logs\n• Setup wizard and all module settings, with import and export in the Android app's format\n\nEarly version: not yet tested on a real module. It can't install module firmware.\n\nBased on Matthew Sauve's open-source Android app (GPLv3). Not made by Solid Circuits. Source: https://github.com/shotnine/teltail",
+      "localizedDescription": "An iPhone version of TelTail Lights, for the TelTail lighting system on electric skateboards. It needs a TelTail module.\n\n• All 18 analog and digital light modes, colors, horn and mode switching\n• Live motor and sensor values with graphs, ESC limits and fault alerts\n• Ride map with speed, distance and CSV logs\n• Setup wizard and all module settings, with import and export in the Android app's format\n\nEarly version: used on one real module (hardware 4.1). It can also install the module's firmware over Bluetooth.\n\nBased on Matthew Sauve's open-source Android app (GPLv3). Not made by Solid Circuits. Source: https://github.com/shotnine/teltail",
       "iconURL": "https://raw.githubusercontent.com/shotnine/teltail/main/Support/AppIcon.png",
       "tintColor": "#30B0C7",
       "category": "utilities",
@@ -796,6 +796,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.3.2",
+          "buildVersion": "5",
+          "date": "2027-01-01",
+          "localizedDescription": "- Installs the module's firmware over Bluetooth: the original 0.20, or the experimental ride lights firmware (colors that follow the throttle, turn signals, no blue). In Settings › Firmware.\n- Helps a module that no longer starts after a failed installation.\n\nThe ride lights firmware has been used on one board with hardware 4.1, and never on hardware 3.4. Export your settings first, and install with the wheels off the ground. If an installation fails, the lights don't work until it is installed again.",
+          "downloadURL": "https://github.com/shotnine/teltail/releases/download/v0.3.2/TelTail-0.3.2.ipa",
+          "size": 3279694,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.2.0",
           "buildVersion": "2",
@@ -858,6 +867,16 @@
       "appID": "com.shotnine.tandem",
       "notify": true,
       "url": "https://github.com/shotnine/tandem/releases/tag/v0.3.1"
+    },
+    {
+      "title": "TelTail 0.3.2",
+      "identifier": "teltail-0.3.2",
+      "caption": "Installs the module's firmware over Bluetooth: the original 0.20, or the experimental ride lights firmware (colors that ",
+      "date": "2027-01-01",
+      "tintColor": "#30B0C7",
+      "appID": "com.shotnine.teltail",
+      "notify": true,
+      "url": "https://github.com/shotnine/teltail/releases/tag/v0.3.2"
     },
     {
       "title": "TelTail 0.2.0",
